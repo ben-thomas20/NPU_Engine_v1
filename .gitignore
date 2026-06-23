@@ -1,0 +1,20 @@
+# Secrets — never commit (holds SERPER_KEY / GOOGLE_CSE_*)
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Run logs
+*.log
+
+# Generated data & notes — NOT committed (regenerable from the engine)
+candidates_*.csv
+*.csv.tmp
+*.txt
+!requirements.txt
+old_cohort_2027-2028/
+
+# Transient run-list subsets (canonical config is schools.json)
+schools_*.json

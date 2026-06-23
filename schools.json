@@ -1,0 +1,2133 @@
+{
+  "_comment": "NY-metro / commutable schools confirmed running SIDearm (verified via probe_schools.py \u2014 fetches a roster page and checks for the /sports/{slug}/roster/{name}/{id} link pattern). Spans D1/D2/D3 to widen the early-career candidate pool beyond the elite programs. Fordham + Hofstra removed (not SIDearm \u2014 would need a custom parser). Sport slugs are the SIDearm standard; a sport a school doesn't sponsor simply returns 0 and is harmless. If a sport you expect returns 0, verify the slug on the school's site (see CLAUDE.md).",
+  "schools": [
+    {
+      "name": "Columbia",
+      "base_url": "https://gocolumbialions.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        },
+        {
+          "slug": "mens-rowing",
+          "display": "Men's Heavyweight Rowing"
+        },
+        {
+          "slug": "lightweight-rowing",
+          "display": "Men's Lightweight Rowing"
+        },
+        {
+          "slug": "womens-rowing",
+          "display": "Women's Rowing"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "track-and-field",
+          "display": "Track & Field"
+        },
+        {
+          "slug": "field-hockey",
+          "display": "Field Hockey"
+        },
+        {
+          "slug": "wrestling",
+          "display": "Wrestling"
+        }
+      ]
+    },
+    {
+      "name": "Princeton",
+      "base_url": "https://goprincetontigers.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        },
+        {
+          "slug": "mens-rowing",
+          "display": "Men's Heavyweight Rowing"
+        },
+        {
+          "slug": "womens-rowing",
+          "display": "Women's Rowing"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "field-hockey",
+          "display": "Field Hockey"
+        },
+        {
+          "slug": "wrestling",
+          "display": "Wrestling"
+        }
+      ]
+    },
+    {
+      "name": "Army West Point",
+      "base_url": "https://goarmywestpoint.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "wrestling",
+          "display": "Wrestling"
+        }
+      ]
+    },
+    {
+      "name": "St. John's",
+      "base_url": "https://redstormsports.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Hofstra",
+      "base_url": "https://gohofstra.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "field-hockey",
+          "display": "Field Hockey"
+        },
+        {
+          "slug": "wrestling",
+          "display": "Wrestling"
+        }
+      ]
+    },
+    {
+      "name": "Wagner",
+      "base_url": "https://wagnerathletics.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Iona",
+      "base_url": "https://ionagaels.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Manhattan",
+      "base_url": "https://gojaspers.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "LIU",
+      "base_url": "https://liuathletics.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Marist",
+      "base_url": "https://goredfoxes.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Stony Brook",
+      "base_url": "https://stonybrookathletics.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "NJIT",
+      "base_url": "https://njithighlanders.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Monmouth",
+      "base_url": "https://monmouthhawks.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Rider",
+      "base_url": "https://gobroncs.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Seton Hall",
+      "base_url": "https://shupirates.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        }
+      ]
+    },
+    {
+      "name": "Sacred Heart",
+      "base_url": "https://sacredheartpioneers.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Adelphi",
+      "base_url": "https://aupanthers.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Pace",
+      "base_url": "https://paceuathletics.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Mercy",
+      "base_url": "https://mercyathletics.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Molloy",
+      "base_url": "https://molloylions.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Queens College",
+      "base_url": "https://queensknights.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        }
+      ]
+    },
+    {
+      "name": "NYU",
+      "base_url": "https://gonyuathletics.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "womens-volleyball",
+          "display": "Women's Volleyball"
+        }
+      ]
+    },
+    {
+      "name": "CCNY",
+      "base_url": "https://ccnyathletics.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "womens-volleyball",
+          "display": "Women's Volleyball"
+        }
+      ]
+    },
+    {
+      "name": "Brooklyn College",
+      "base_url": "https://brooklyncollegeathletics.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        }
+      ]
+    },
+    {
+      "name": "Yeshiva",
+      "base_url": "https://yumacs.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        }
+      ]
+    },
+    {
+      "name": "Manhattanville",
+      "base_url": "https://govaliants.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "SUNY Purchase",
+      "base_url": "https://purchasecollegeathletics.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "womens-volleyball",
+          "display": "Women's Volleyball"
+        }
+      ]
+    },
+    {
+      "name": "Farmingdale State",
+      "base_url": "https://farmingdalesports.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Syracuse",
+      "base_url": "https://cuse.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Cornell",
+      "base_url": "https://cornellbigred.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Binghamton",
+      "base_url": "https://bubearcats.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Albany",
+      "base_url": "https://ualbanysports.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Boston College",
+      "base_url": "https://bceagles.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Boston University",
+      "base_url": "https://goterriers.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Northeastern",
+      "base_url": "https://nuhuskies.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "UMass",
+      "base_url": "https://umassathletics.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Holy Cross",
+      "base_url": "https://goholycross.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Merrimack",
+      "base_url": "https://merrimackathletics.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Bentley",
+      "base_url": "https://bentleyfalcons.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Bryant",
+      "base_url": "https://bryantbulldogs.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "UConn",
+      "base_url": "https://uconnhuskies.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Fairfield",
+      "base_url": "https://fairfieldstags.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Maryland",
+      "base_url": "https://umterps.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Towson",
+      "base_url": "https://towsontigers.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Loyola Maryland",
+      "base_url": "https://loyolagreyhounds.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "UMBC",
+      "base_url": "https://umbcretrievers.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Mount St. Mary's",
+      "base_url": "https://mountathletics.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Morgan State",
+      "base_url": "https://morganstatebears.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Rutgers",
+      "base_url": "https://scarletknights.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Saint Peter's",
+      "base_url": "https://saintpeterspeacocks.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Fairleigh Dickinson",
+      "base_url": "https://fduknights.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Stevens",
+      "base_url": "https://stevensducks.com",
+      "sports": [
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Delaware",
+      "base_url": "https://bluehens.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    },
+    {
+      "name": "Delaware State",
+      "base_url": "https://dsuhornets.com",
+      "sports": [
+        {
+          "slug": "football",
+          "display": "Football"
+        },
+        {
+          "slug": "mens-soccer",
+          "display": "Men's Soccer"
+        },
+        {
+          "slug": "womens-soccer",
+          "display": "Women's Soccer"
+        },
+        {
+          "slug": "mens-basketball",
+          "display": "Men's Basketball"
+        },
+        {
+          "slug": "womens-basketball",
+          "display": "Women's Basketball"
+        },
+        {
+          "slug": "baseball",
+          "display": "Baseball"
+        },
+        {
+          "slug": "softball",
+          "display": "Softball"
+        },
+        {
+          "slug": "mens-lacrosse",
+          "display": "Men's Lacrosse"
+        },
+        {
+          "slug": "womens-lacrosse",
+          "display": "Women's Lacrosse"
+        }
+      ]
+    }
+  ]
+}

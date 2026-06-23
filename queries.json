@@ -1,0 +1,9 @@
+{
+  "_comment": "Named Google boolean searches for sourcing experienced (not just-graduated) candidates. Run one with `--query-name KEY`, all with `--all`, or pass a raw query with `--query \"...\"`. Edit/add freely per role. Tips: keep `site:linkedin.com/in` at the front; wrap each OR-group in parentheses; a SPACE between groups acts as AND (must match all). Use AND between an athlete signal and a role/experience signal to find athletes who are NOW in that role — not just anyone matching either.",
+
+  "athlete_ae_3yoe": "site:linkedin.com/in (\"former athlete\" OR \"ex-athlete\" OR \"college athlete\" OR \"NCAA\" OR \"Division I\" OR \"D1 athlete\" OR \"student-athlete\" OR \"collegiate athlete\" OR \"former player\") (\"Account Executive\" OR \"AE\") (\"3 years\" OR \"3+ years\" OR \"4 years\" OR \"5 years\") (\"SaaS\" OR \"B2B\" OR \"SaaS sales\" OR \"B2B sales\")",
+
+  "athlete_sdr_bdr": "site:linkedin.com/in (\"former athlete\" OR \"student-athlete\" OR \"NCAA\" OR \"Division I\" OR \"college athlete\") (\"SDR\" OR \"BDR\" OR \"Sales Development Representative\" OR \"Business Development Representative\")",
+
+  "athlete_broad": "site:linkedin.com/in (\"former athlete\" OR \"ex-athlete\" OR \"college athlete\" OR \"NCAA\" OR \"Division I\" OR \"D1 athlete\" OR \"student-athlete\" OR \"collegiate athlete\" OR \"professional athlete\" OR \"former player\")"
+}
